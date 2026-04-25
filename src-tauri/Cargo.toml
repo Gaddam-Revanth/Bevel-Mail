@@ -1,0 +1,36 @@
+[package]
+name = "tauri-app"
+version = "0.1.0"
+description = "A Tauri App"
+authors = ["you"]
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+name = "tauri_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+hex = "0.4"
+bip39 = "2.0.0"
+rand = "0.8"
+bevel-crypto = { path = "../../Bevel Protocol/crates/bevel-crypto" }
+bevel-p2p = { path = "../../Bevel Protocol/crates/bevel-p2p" }
+bevel-onion = { path = "../../Bevel Protocol/crates/bevel-onion" }
+bevel-audit = { path = "../../Bevel Protocol/crates/bevel-audit" }
+bevel-storage = { path = "../../Bevel Protocol/crates/bevel-storage" }
+bevel-protocol = { path = "../../Bevel Protocol/crates/bevel-protocol" }
+libp2p = { version = "0.53", features = ["tcp", "quic", "noise", "yamux", "kad", "identify", "relay", "request-response", "tokio", "macros"] }
+
