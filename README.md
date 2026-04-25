@@ -17,7 +17,7 @@
 - **DMP Addresses**: Every user has a unique, immutable Decentralized Message Protocol address.
 
 ### 🌐 Decentralized Networking
-- **BNS (@bevel.net)**: Claim your human-readable handle on the Bevel Name Service, registered directly on the Kademlia DHT.
+- **BNS (@bevel.com)**: Claim your human-readable handle on the Bevel Name Service, registered directly on the Kademlia DHT.
 - **Onion Routing**: Messages are wrapped in multiple layers of encryption and routed through a decentralized P2P network to ensure metadata privacy.
 - **SFP (Store-and-Forward)**: Receive messages even while offline via decentralized DHT storage cells.
 

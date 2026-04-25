@@ -394,7 +394,7 @@ function App() {
           </div>
           
           <div className="mb-10">
-            <label className="block text-xs font-bold text-gray-500 uppercase tracking-widest mb-3 px-1">Choose your @bevel.net</label>
+            <label className="block text-xs font-bold text-gray-500 uppercase tracking-widest mb-3 px-1">Choose your @bevel.com</label>
             <div className="flex items-center gap-3 p-1 bg-black/40 rounded-xl border border-white/10 focus-within:border-bevel-accent/50 transition-all">
               <input
                 type="text"
@@ -403,7 +403,7 @@ function App() {
                 placeholder="revanth"
                 className="flex-1 bg-transparent px-4 py-3 outline-none text-white font-medium"
               />
-              <span className="text-gray-500 font-bold pr-4">@bevel.net</span>
+              <span className="text-gray-500 font-bold pr-4">@bevel.com</span>
             </div>
           </div>
           
@@ -476,7 +476,7 @@ function App() {
               {handle[0]?.toUpperCase() || 'B'}
             </div>
             <div className="hidden lg:block flex-1 min-w-0">
-              <p className="text-sm font-bold truncate">{handle}@bevel.net</p>
+              <p className="text-sm font-bold truncate">{handle}@bevel.com</p>
               <div className="flex items-center gap-1.5 mt-0.5">
                 <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
                 <p className="text-[10px] text-gray-500 font-bold uppercase tracking-wider">P2P Active</p>
@@ -675,7 +675,7 @@ function App() {
                   <div className="flex gap-4 p-2 rounded border-l-2 border-bevel-accent bg-white/[0.02]">
                     <span className="text-gray-600">14:09:05</span>
                     <span className="text-bevel-accent">[BNS]</span>
-                    <span className="text-gray-400">Handle {handle}@bevel.net resolved successfully</span>
+                    <span className="text-gray-400">Handle {handle}@bevel.com resolved successfully</span>
                   </div>
                 </div>
               </div>
@@ -719,7 +719,7 @@ function App() {
                     type="text"
                     value={composeTo}
                     onChange={(e) => setComposeTo(e.target.value)}
-                    placeholder="alice@bevel.net"
+                    placeholder="alice@bevel.com"
                     className="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3 outline-none focus:border-bevel-accent/50 transition-all font-medium"
                   />
                 </div>

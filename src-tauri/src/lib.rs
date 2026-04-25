@@ -181,7 +181,7 @@ async fn register_handle(
     let full_handle = if handle.contains('@') {
         handle
     } else {
-        format!("{}@bevel.net", handle)
+        format!("{}@bevel.com", handle)
     };
 
     // Run registration in background so we don't block the UI if DHT is slow/unreachable
